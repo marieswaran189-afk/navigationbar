@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+        }
+
+        nav a {
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: rgb(0, 0, 0);
+        }
+
+        section {
+            display: none;   
+            padding: 100px;
+            text-align: center;
+            height: 100vh;
+        }
+        
+        #home {
+            background-color: rgb(130, 45, 147);
+            color: white;
+            display: block;  
+        }
+
+        #about {
+            background-color: rgb(143, 126, 225);
+            color: white;
+        }
+
+        #contact {
+            background-color: aqua;
+            color: black;
+        }
+    </style>
+
+    <script>
+        function showSection(id) {
+            document.getElementById("home").style.display = "none";
+            document.getElementById("about").style.display = "none";
+            document.getElementById("contact").style.display = "none";
+
+            document.getElementById(id).style.display = "block";
+        }
+    </script>
+
+</head>
+<body>
+
+    <nav>
+        <button><a href="#" onclick="showSection('home')">Home</a></button>
+        <button><a href="#" onclick="showSection('about')">About</a></button>
+        <button><a href="#" onclick="showSection('contact')">Contact</a></button>
+    </nav>
+
+    <section id="home">
+        <h1>Welcome to Our Website</h1>
+        <p>This is the Home page section.</p>
+        <img src="https://i.pinimg.com/736x/38/15/d6/3815d6ee702d973e78c5898d8b55818f.jpg" height="500">
+    </section>
+
+    <section id="about">
+        <h1>About Us</h1>
+        <p>This section contains information about us.</p>
+        <img src="https://i.pinimg.com/736x/fd/8d/9b/fd8d9b7112c38259d0a3ff6dc3205646.jpg" height="500">
+    </section>
+
+    <section id="contact">
+        <h1>Contact Us</h1>
+        <p>Email: example@email.com</p>
+        <p>Phone: +91 9876543210</p>
+        <img src="https://i.pinimg.com/1200x/ec/b1/f7/ecb1f7d0f00a9c55530163640865604a.jpg" height="500">
+        </section>
+
+</body>
+</html>
